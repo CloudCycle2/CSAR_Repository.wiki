@@ -1,9 +1,20 @@
 # Agenda 09.12.2014
 
-TODO
+## Erste Implementierung
+* Upload / Download CSAR - REST
+* Upload / Download CSAR - GUI
 
 # Agenda 02.12.2014
 
 ## Architektur
-* Frage des User Verwaltung
+* Frage der User Verwaltung
 * relationale Datenbank und Filesystem
+
+## Datenmodell
+* ER-Diagramm?
+* Kardinalitäten
+
+## Protokoll
+* Entschieden Log4j und Hibernate zu nutzen
+* GUI Prototyp gehört nicht in Angebot
+* 
