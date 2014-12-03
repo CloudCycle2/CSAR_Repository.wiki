@@ -1,6 +1,7 @@
 # Agenda 09.12.2014
 * Tests (Technologie, Abdeckung, ...)
 * Workflow: Wie Pull-Requests markieren, die man mergen kann/darf/soll?
+* einheitliche Commit Kommentare
 
 ## Erste Implementierung
 * Upload / Download CSAR - REST
