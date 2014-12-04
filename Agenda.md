@@ -2,6 +2,7 @@
 * Tests (Technologie, Abdeckung, ...)
 * Workflow: Wie Pull-Requests markieren, die man mergen kann/darf/soll?
 * einheitliche Commit Kommentare
+* throws Exception vs return false
 
 ## Erste Implementierung
 * Upload / Download CSAR - REST
