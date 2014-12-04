@@ -3,6 +3,7 @@
 * Workflow: Wie Pull-Requests markieren, die man mergen kann/darf/soll?
 * einheitliche Commit Kommentare
 * throws Exception vs return false
+* are CsarFiles final = not updateable, only delete possible? 
 
 ## Erste Implementierung
 * Upload / Download CSAR - REST
