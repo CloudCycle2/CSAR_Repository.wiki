@@ -6,7 +6,7 @@
 * are CsarFiles final = not updateable, only delete possible? 
 * consistent handling of getResult for failed services
 * where to log errors via logger? (on which level?)
-* Konsistenten Hadnling von Exceptions
+* Konsistenten Handling von Exceptions
 
 ## Erste Implementierung
 * Upload / Download CSAR - REST
