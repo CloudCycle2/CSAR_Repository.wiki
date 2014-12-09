@@ -19,6 +19,7 @@
   * Wenn eine Exception erscheint: Errors, die auf unterster Ebene geloggt werden sollen
   * Debug: Informationen fuer den Entwickler
   * Info: Informationen die in der Produktion gebraucht werden
+  * GetResult() soll Fehler in die Log schreiben
 
 ## Erste Implementierung
 * Upload / Download CSAR - REST
