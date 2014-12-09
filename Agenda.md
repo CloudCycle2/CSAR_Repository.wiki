@@ -8,11 +8,13 @@
   * Keyword "refs" mit dem Verweis auf das Ticket wenn committed wird
   * Keyword "fixes" mit dem Verweis auf das Ticket wenn der Pull Request gemerged wird
   * Genauere Beschreibung des Pull Requests im Kommentarfeld
-* throws Exception vs return false
+* Konsistentes Exception Handling
+  * Eventuell eigene Exception definieren die sofort behandelt werden kann (PersistenceException?) falls auf unterster Ebene eine erscheint
+  * Aus dem AbstractService soll getResult() abgeleitet werden
+  * Log einbauen
+
 * are CsarFiles final = not updateable, only delete possible? 
-* consistent handling of getResult for failed services
 * where to log errors via logger? (on which level?)
-* Konsistenten Handling von Exceptions
 
 ## Erste Implementierung
 * Upload / Download CSAR - REST
