@@ -5,6 +5,8 @@
 * Workflow: Wie Pull-Requests markieren, die man mergen kann/darf/soll?
   * Pull Request auf "assigned" setzen wenn dieser gereviewed wird und auf "fixed" wenn dieser Pull Request gefixt ist
 * einheitliche Commit Kommentare
+  * Keyword "refs" mit dem Verweis auf das Ticket wenn committed wird
+  * Keyword "fixes" mit dem Verweis auf das Ticket wenn der Pull Request gemerged wird
 * throws Exception vs return false
 * are CsarFiles final = not updateable, only delete possible? 
 * consistent handling of getResult for failed services
