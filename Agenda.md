@@ -3,6 +3,7 @@
   * JUnit
   * EclEmma
 * Workflow: Wie Pull-Requests markieren, die man mergen kann/darf/soll?
+  * Pull Request auf "assigned" setzen wenn dieser gereviewed wird und auf "fixed" wenn dieser Pull Request gefixt ist
 * einheitliche Commit Kommentare
 * throws Exception vs return false
 * are CsarFiles final = not updateable, only delete possible? 
