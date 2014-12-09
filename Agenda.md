@@ -16,7 +16,7 @@
 * Soll eine Updatefunktion fuer CSARs implementiert werden?
   * Nein, eine neue Version ist voellig ausreichend
 * Wie sollen Informationen geloggt werden?
-  * Wenn eine Exception erscheint: Error
+  * Wenn eine Exception erscheint: Errors, die auf unterster Ebene geloggt werden sollen
   * Debug: Informationen fuer den Entwickler
   * Info: Informationen die in der Produktion gebraucht werden
 
