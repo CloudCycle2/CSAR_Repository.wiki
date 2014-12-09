@@ -7,6 +7,7 @@
 * einheitliche Commit Kommentare
   * Keyword "refs" mit dem Verweis auf das Ticket wenn committed wird
   * Keyword "fixes" mit dem Verweis auf das Ticket wenn der Pull Request gemerged wird
+  * Genauere Beschreibung des Pull Requests im Kommentarfeld
 * throws Exception vs return false
 * are CsarFiles final = not updateable, only delete possible? 
 * consistent handling of getResult for failed services
