@@ -13,9 +13,12 @@
   * Aus dem AbstractService soll getResult() abgeleitet werden
   * Log einbauen
 
-* are CsarFiles final = not updateable, only delete possible?
-  * Yes!
-* where to log errors via logger? (on which level?)
+* Soll eine Updatefunktion fuer CSARs implementiert werden?
+  * Nein, eine neue Version ist voellig ausreichend
+* Wie sollen Informationen geloggt werden?
+  * Wenn eine Exception erscheint: Error
+  * Debug: Informationen fuer den Entwickler
+  * Info: Informationen die in der Produktion gebraucht werden
 
 ## Erste Implementierung
 * Upload / Download CSAR - REST
