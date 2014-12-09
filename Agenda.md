@@ -9,7 +9,7 @@
   * Keyword "fixes" mit dem Verweis auf das Ticket wenn der Pull Request gemerged wird
   * Genauere Beschreibung des Pull Requests im Kommentarfeld
 * Konsistentes Exception Handling
-  * Eventuell eigene Exception definieren die sofort behandelt werden kann (PersistenceException?) falls auf unterster Ebene eine erscheint
+  * Eigene PersistenceException definieren die sofort behandelt werden kann falls auf unterster Ebene eine erscheint
   * Aus dem AbstractService soll getResult() abgeleitet werden
   * Log einbauen
 
