@@ -1,5 +1,7 @@
 # Agenda 09.12.2014
 * Tests (Technologie, Abdeckung, ...)
+  * JUnit
+  * EclEmma
 * Workflow: Wie Pull-Requests markieren, die man mergen kann/darf/soll?
 * einheitliche Commit Kommentare
 * throws Exception vs return false
