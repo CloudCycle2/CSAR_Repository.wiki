@@ -13,7 +13,8 @@
   * Aus dem AbstractService soll getResult() abgeleitet werden
   * Log einbauen
 
-* are CsarFiles final = not updateable, only delete possible? 
+* are CsarFiles final = not updateable, only delete possible?
+  * Yes!
 * where to log errors via logger? (on which level?)
 
 ## Erste Implementierung
