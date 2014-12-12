@@ -3,6 +3,13 @@
   * Was wollen wir testen
   * Issues erstellen
 
+#Agenda 12.12.2014
+* GUI Mockups
+* Zukunft von JSF
+  * JSF hat keine Zukunft --> Servlets
+* REST Handling
+  * REST wird immer einen internen Milestone nach der GUI umgesetzt
+
 # Agenda 09.12.2014
 * Tests (Technologie, Abdeckung, ...)
   * JUnit
