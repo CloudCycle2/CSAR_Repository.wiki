@@ -1,3 +1,8 @@
+# Agenda 16.12.2014
+* Tests
+  * Was wollen wir testen
+  * Issues erstellen
+
 # Agenda 09.12.2014
 * Tests (Technologie, Abdeckung, ...)
   * JUnit
