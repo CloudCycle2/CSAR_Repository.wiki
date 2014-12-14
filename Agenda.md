@@ -2,6 +2,7 @@
 * Tests
   * Was wollen wir testen
   * Issues erstellen
+* Attribute mit this accessen
 
 #Agenda 12.12.2014
 * GUI Mockups
