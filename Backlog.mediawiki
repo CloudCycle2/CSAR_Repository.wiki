@@ -1,3 +1,5 @@
 * Repo mit Daten von Betreuern (existierende CSARs) http://192.168.209.245:8080/demo-repo/
 * Pläne sollten nur ähnlich Admin-UI implementiert werden (muss man halt vergleichen)
 ** Zugriff direkt auf BPS, nicht auf Container-API
+* Csar / CsarFiles zeigen wo sie deployed sind
+* Live-Daten für OpenTosca Ansicht (Anzeige von Live-Daten): Liste von laufenden Instanzen (ServiceInstances)
