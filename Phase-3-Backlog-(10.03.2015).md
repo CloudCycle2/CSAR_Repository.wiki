@@ -2,7 +2,7 @@
 * Aufgabe: Bauen einer CSAR die das CMS deployed
 
 * Topologie
-# VM Starten
+** VM Starten
 # Websphere installieren
 # DB2 installieren
 # Websphere (JDBC) konfigurieren
