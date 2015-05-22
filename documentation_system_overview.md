@@ -1,5 +1,4 @@
 #System Overview
-*todo: image of system*
 
 ## Components
 ### Templates
